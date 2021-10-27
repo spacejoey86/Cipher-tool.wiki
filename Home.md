@@ -4,7 +4,7 @@ Recommended method:
 2. Open the git bash tool in the folder you want to put the cipher tool
 4. use the command `git clone https://github.com/spacejoey86/Cipher-tool.git` 
 
-Quicker method, without git:
+Method without git:
 1. Go to the main page of this github repository, press the green 'code' button and then 'Download ZIP'
 
 # The interface
