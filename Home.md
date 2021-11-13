@@ -6,6 +6,7 @@ Recommended method:
 
 Method without git:
 1. Go to the main page of this github repository, press the green 'code' button and then 'Download ZIP'
+2. Unzip the ZIP file
 
 # The interface
 ## Menu bar
