@@ -15,9 +15,11 @@ Under the _file menu_ there are tools for inputting and outputting text, and res
 
 The _analysis menu_ adds _stages_ for analysing cipher text, for example _frequency analysis_
 
-The _text stage menu_ is for adding _stages _that manipulate the text, such as removing punctuation
+The _text stage menu_ is for adding _stages _ that manipulate the text, such as removing punctuation
 
-Finally, the _solve stage menu_ adds _stages_ which decode/encode ciphertext
+The _solve stage menu_ adds _stages_ which decode/encode ciphertext
+
+Finally, the _output menu_ adds stages that modify the output after all the other stages are done.
 
 ## Stages list
 
