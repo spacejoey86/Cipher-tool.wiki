@@ -2,7 +2,8 @@
 Recommended method: 
 1. Download Git [ here](https://git-scm.com/) and install
 2. Open the git bash tool in the folder you want to put the cipher tool
-4. use the command `git clone https://github.com/spacejoey86/Cipher-tool.git` 
+3. use the command `git clone https://github.com/spacejoey86/Cipher-tool.git`
+4. After you do this the first time use the command `git pull` instead
 
 Method without git:
 1. Go to the main page of this github repository, press the green 'code' button and then 'Download ZIP'
@@ -30,6 +31,8 @@ To select a stage, click on it. Any options will appear on the left hand side of
 At the bottom of the stages list are three buttons. They move the selected stage up, delete it or move it down.
 
 To the left of each stage is a check box. You can untick it to disable that stage. It will not process the ciphertext.
+
+Tip: You can use the shortcuts `Control + page up`/`page down` and `Control + tab`/`Control + shift + tab` to switch between the stages quickly
 
 ## Stages frame
 
