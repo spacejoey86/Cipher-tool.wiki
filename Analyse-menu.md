@@ -12,6 +12,10 @@ Lists the frequency of each letter found in the ciphertext in order of descendin
 
 Lists the frequency of each pair of letters found in the ciphertext in order of decreasing frequency. Typically used after removing punctuation and spaces.
 
+## Index of Coincedence
+
+The chance of two randomly chosen letters in the text being the same. English plaintext, monoalphabetic and transposition ciphers will have an IoC of around 0.0667. For others such as polyalphabetic ciphers the expected value is around 0.0385 (Shorter keywords are expected to have a higher value)
+
 ## Word finder
 Used for a monoalphabetic substitution cipher when you know a word that might be in the plaintext. Enter it in the box, and it will list potential matches in the ciphertext, based on where there are repeated letters. (Therefore it is only useful if you word has repeated letters in it; `cipher` is bad, `vigenere` and `substitution` are good. The longer the better). You can then use frequency analysis, bigrams etc. to see which is most likely, and then use the _substituition solver_ stage.
 
