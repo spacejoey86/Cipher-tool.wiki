@@ -16,8 +16,40 @@ Choose encode or decode, and drag the sliders/ press the cycle button to change 
 Enter the keyword and choose encode or decode.
 
 See also the vigenere keyword length tool
-## Transposition
-WIP
+
+## Rail fence
+The first option describes how the cipher was encoded/how you want to encode it. The options are:
+
+Write vertically read horizontally, with plaintext `plaintext`, ciphertext `pntlitxae` and keylength 3:
+
+_This is the default and is by far the most common_
+```
+p       n       t
+  l   i   t   x 
+    a       e  
+```
+Write horizontally read vertically with the same plaintext and keylength, and ciphertext `pixnlttea`:
+```
+p       l       a
+  i   n   t   e 
+    x       t  
+```
+## Scytale
+
+Similar to rail fence, the options now look like this:
+
+Write vertically read horizontally, with plaintext `plaintext`, ciphertext `pielnxatt` and keylength 3:
+```
+p     i     e
+  l     n     x
+    a     t     t
+```
+Write horizontally read vertically with the same plaintext and keylength, and ciphertext `pielnxatt`:
+```
+p     l     a
+  i     n     t
+    e     x     t
+```
 ## Morse
 For decoding morse code. Your input should be dots (`.`) and dashes (`-`), seperated by spaces (` `)
 
